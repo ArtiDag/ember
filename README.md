@@ -1,12 +1,18 @@
-# Ember
+# Ember — Desktop Pet for macOS and Windows
 
-**A desktop pet for macOS and Windows.** Imp the black cat and Sparky the bunny live on top of
+**A free virtual pet for your desktop on macOS and Windows.** Imp the black cat and Sparky the bunny live on top of
 your windows: they stroll around, follow the cursor, react to clicks, listen to music with you,
 fall asleep when you step away, and now and then say something in a speech bubble — a joke, a fun
 fact, a bit of encouragement or a reminder to stretch. They never get in the way: the pet never
 steals focus, and clicks pass through its transparent areas.
 
-![Imp and Sparky](docs/media/ember.gif)
+[![Download for macOS — Apple Silicon](https://img.shields.io/badge/Download-macOS%20%28Apple%20Silicon%29-111827?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/ArtiDag/ember/releases/download/v0.1.0/Ember-0.1.0-mac-arm64.dmg)
+[![Download for macOS — Intel](https://img.shields.io/badge/Download-macOS%20%28Intel%29-374151?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/ArtiDag/ember/releases/download/v0.1.0/Ember-0.1.0-mac-x64.dmg)
+[![Download for Windows 10 / 11](https://img.shields.io/badge/Download-Windows%2010%20%2F%2011-0078D4?style=for-the-badge)](https://github.com/ArtiDag/ember/releases/download/v0.1.0/Ember-0.1.0-win-x64-setup.exe)
+
+**Version 0.1.0** · [Installation guide](#download-and-install) · [All releases](https://github.com/ArtiDag/ember/releases)
+
+![Imp and Sparky — animated desktop cat and bunny](docs/media/ember.gif)
 
 The interface and the phrases are available in English, Russian and Chinese.
 
@@ -14,20 +20,22 @@ The interface and the phrases are available in English, Russian and Chinese.
 
 ### 1. Download the installer
 
-1. Open the **[latest release](https://github.com/artemartidag-ux/ember/releases/latest)**.
-2. Scroll down to **Assets** and click the file for your computer — the download starts right away:
+Click a download button above or choose your installer below. These links download the app
+directly — no need to browse the source code or look for **Assets**.
 
-| Your computer | File to download |
+| Your computer | Direct download · version 0.1.0 |
 | --- | --- |
-| Mac with Apple silicon (M1, M2, M3, M4) | `Ember-0.1.0-mac-arm64.dmg` |
-| Mac with an Intel processor | `Ember-0.1.0-mac-x64.dmg` |
-| Windows 10 or 11 | `Ember-0.1.0-win-x64-setup.exe` |
+| Mac with Apple silicon (M-series chip) | [**Download for Mac — Apple Silicon (.dmg)**](https://github.com/ArtiDag/ember/releases/download/v0.1.0/Ember-0.1.0-mac-arm64.dmg) |
+| Mac with an Intel processor | [**Download for Mac — Intel (.dmg)**](https://github.com/ArtiDag/ember/releases/download/v0.1.0/Ember-0.1.0-mac-x64.dmg) |
+| Windows 10 or 11 (x64) | [**Download for Windows (.exe)**](https://github.com/ArtiDag/ember/releases/download/v0.1.0/Ember-0.1.0-win-x64-setup.exe) |
+
+[Latest release and release notes](https://github.com/ArtiDag/ember/releases/latest) · [All releases](https://github.com/ArtiDag/ember/releases)
 
 Not sure which Mac you have? Click the Apple menu (top left) → **About This Mac**. If it says
 "Chip: Apple M…", take `mac-arm64`; if it says "Processor: Intel", take `mac-x64`.
 
 **Don't use the green "Code" button or "Source code (zip)".** They download the source code for
-developers — there is no app inside. The app is only in the `.dmg` and `.exe` files under **Assets**.
+developers — there is no app inside. Use the `.dmg` or `.exe` installer linked above.
 
 ### 2. Install on a Mac
 
@@ -62,7 +70,7 @@ xattr -dr com.apple.quarantine /Applications/Ember.app
    **Quit** are there. Ember is also in the Start menu.
 
 The Windows version is tested less than the Mac one. If something doesn't work, please open an
-[issue](https://github.com/artemartidag-ux/ember/issues).
+[issue](https://github.com/ArtiDag/ember/issues).
 
 ## What Ember knows about you — nothing
 
@@ -132,7 +140,7 @@ If npm 11+ warns about blocked install scripts, they are already allowed in
 - **Sparky** — a bunny in the same style ([src/renderer/common/rigs/bunny.ts](src/renderer/common/rigs/bunny.ts)):
   long ears, a pompom tail, moves by hopping.
 
-Nine emotions ([src/shared/expressions.ts](src/shared/expressions.ts)):
+Nine emotions:
 
 | | 1 | 2 | 3 |
 | --- | --- | --- | --- |
